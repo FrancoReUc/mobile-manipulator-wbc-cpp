@@ -1,0 +1,13 @@
+{
+  "build_type": "Release",
+  "num_solves": 5000,
+  "num_obstacles": 4,
+  "solve_time_us": {"median": 17.57, "p95": 34.84, "p99": 42.16, "max": 59.16, "mean": 21.78},
+  "compute_time_us": {"median": 31.78, "p95": 49.20, "p99": 57.29, "max": 73.85, "mean": 36.02},
+  "control_rate_hz": 56905.5,
+  "success_fraction": 1,
+  "active_obstacle_fraction": 0.1914,
+  "max_dropped_obstacle_constraints": 0,
+  "min_clearance_m": 0.0608198,
+  "base_travel_m": 4.34402
+}

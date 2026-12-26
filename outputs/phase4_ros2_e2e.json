@@ -1,0 +1,36 @@
+{
+  "controller_mode": "qp",
+  "scenario": "B",
+  "duration_s": 13.0,
+  "physics_rate_hz": 1000,
+  "control_rate_hz": 500,
+  "control_steps": 6500,
+  "realtime_pacing": false,
+  "messages_published": {
+    "/joint_states": 6500,
+    "/wbc/target_pose": 6500,
+    "/wbc/obstacles": 6500
+  },
+  "messages_received": {
+    "/wbc/torque_cmd": 6500,
+    "/wbc/diagnostics": 6500,
+    "/wbc/markers": 650,
+    "/tf": 650
+  },
+  "timeouts": 0,
+  "wall_time_s": 6.44,
+  "achieved_loop_rate_hz": 1008.5,
+  "position_rmse_mm": 155.73,
+  "orientation_rmse_deg": 1.002,
+  "min_clearance_m": 0.0499,
+  "collision_count": 0,
+  "collision_frames": 0,
+  "max_torque_ratio": 1.0,
+  "max_velocity_ratio": 0.9921,
+  "max_joint_limit_violation_rad": 0.0,
+  "solve_time_us_median": 24.63,
+  "solve_time_us_p99": 67.58,
+  "solve_time_us_max": 114.64,
+  "unsolved_steps": 0,
+  "all_solved": true
+}

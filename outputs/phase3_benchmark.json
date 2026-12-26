@@ -1,0 +1,161 @@
+{
+  "settings": {
+    "library_version": "0.3.0",
+    "mujoco_version": "4.2.0",
+    "physics_rate_hz": 1000,
+    "control_rate_hz": 500,
+    "random_seed": null,
+    "note": "no random inputs; only the solve times vary between runs"
+  },
+  "scenarios": {
+    "A": {
+      "title": "Moving SE(3) target in free space",
+      "duration_s": 14.0,
+      "mass_scale": 1.0,
+      "scaled_bodies": [],
+      "controllers": {
+        "qp": {
+          "position_rmse_mm": 0.24,
+          "orientation_rmse_deg": 0.035,
+          "final_second_position_rmse_mm": 0.11,
+          "min_clearance_m": null,
+          "collision_count": 0,
+          "collision_frames": 0,
+          "max_torque_ratio": 0.4742,
+          "max_joint_limit_violation_rad": 0.0,
+          "max_velocity_ratio": 0.98,
+          "solve_time_us_median": 21.37,
+          "solve_time_us_p99": 46.04,
+          "unsolved_steps": 0
+        },
+        "dls": {
+          "position_rmse_mm": 0.76,
+          "orientation_rmse_deg": 0.021,
+          "final_second_position_rmse_mm": 1.36,
+          "min_clearance_m": null,
+          "collision_count": 0,
+          "collision_frames": 0,
+          "max_torque_ratio": 0.3576,
+          "max_joint_limit_violation_rad": 0.0,
+          "max_velocity_ratio": 1.4641,
+          "solve_time_us_median": 2.06,
+          "solve_time_us_p99": 2.6,
+          "unsolved_steps": 0
+        }
+      }
+    },
+    "B": {
+      "title": "Moving obstacles",
+      "duration_s": 13.0,
+      "mass_scale": 1.0,
+      "scaled_bodies": [],
+      "controllers": {
+        "qp": {
+          "position_rmse_mm": 155.8,
+          "orientation_rmse_deg": 1.002,
+          "final_second_position_rmse_mm": 0.08,
+          "min_clearance_m": 0.0499,
+          "collision_count": 0,
+          "collision_frames": 0,
+          "max_torque_ratio": 1.0,
+          "max_joint_limit_violation_rad": 0.0,
+          "max_velocity_ratio": 0.9921,
+          "solve_time_us_median": 23.57,
+          "solve_time_us_p99": 60.26,
+          "unsolved_steps": 0
+        },
+        "dls": {
+          "position_rmse_mm": 0.15,
+          "orientation_rmse_deg": 0.005,
+          "final_second_position_rmse_mm": 0.09,
+          "min_clearance_m": -0.2017,
+          "collision_count": 3,
+          "collision_frames": 2144,
+          "max_torque_ratio": 0.2799,
+          "max_joint_limit_violation_rad": 0.0,
+          "max_velocity_ratio": 0.5113,
+          "solve_time_us_median": 2.65,
+          "solve_time_us_p99": 3.31,
+          "unsolved_steps": 0
+        }
+      }
+    },
+    "C": {
+      "title": "Limit stress test",
+      "duration_s": 12.0,
+      "mass_scale": 1.0,
+      "scaled_bodies": [],
+      "controllers": {
+        "qp": {
+          "position_rmse_mm": 1187.57,
+          "orientation_rmse_deg": 67.365,
+          "final_second_position_rmse_mm": 1.13,
+          "min_clearance_m": null,
+          "collision_count": 0,
+          "collision_frames": 0,
+          "max_torque_ratio": 1.0,
+          "max_joint_limit_violation_rad": 0.0,
+          "max_velocity_ratio": 0.9936,
+          "solve_time_us_median": 29.27,
+          "solve_time_us_p99": 50.95,
+          "unsolved_steps": 0
+        },
+        "dls": {
+          "position_rmse_mm": 1207.45,
+          "orientation_rmse_deg": 70.646,
+          "final_second_position_rmse_mm": 34.19,
+          "min_clearance_m": null,
+          "collision_count": 0,
+          "collision_frames": 0,
+          "max_torque_ratio": 1.0,
+          "max_joint_limit_violation_rad": 0.02529,
+          "max_velocity_ratio": 31.4266,
+          "solve_time_us_median": 1.63,
+          "solve_time_us_p99": 2.42,
+          "unsolved_steps": 0
+        }
+      }
+    },
+    "D": {
+      "title": "Model mismatch with obstacles",
+      "duration_s": 13.0,
+      "mass_scale": 1.15,
+      "scaled_bodies": [
+        "arm_link_3",
+        "arm_link_4",
+        "arm_link_5",
+        "arm_link_6"
+      ],
+      "controllers": {
+        "qp": {
+          "position_rmse_mm": 221.08,
+          "orientation_rmse_deg": 1.206,
+          "final_second_position_rmse_mm": 13.33,
+          "min_clearance_m": 0.0501,
+          "collision_count": 0,
+          "collision_frames": 0,
+          "max_torque_ratio": 1.0,
+          "max_joint_limit_violation_rad": 0.0,
+          "max_velocity_ratio": 0.9928,
+          "solve_time_us_median": 23.89,
+          "solve_time_us_p99": 60.39,
+          "unsolved_steps": 0
+        },
+        "dls": {
+          "position_rmse_mm": 14.62,
+          "orientation_rmse_deg": 1.034,
+          "final_second_position_rmse_mm": 13.76,
+          "min_clearance_m": -0.2688,
+          "collision_count": 3,
+          "collision_frames": 2239,
+          "max_torque_ratio": 0.276,
+          "max_joint_limit_violation_rad": 0.0,
+          "max_velocity_ratio": 0.5197,
+          "solve_time_us_median": 2.71,
+          "solve_time_us_p99": 3.79,
+          "unsolved_steps": 0
+        }
+      }
+    }
+  }
+}
