@@ -384,3 +384,7 @@ The launch ends when the bridge finishes, and fails if the bridge does.
 ## License
 
 MIT, see `LICENSE`.
+
+**Keywords:** whole-body control, mobile manipulator, quadratic programming
+(QP), control barrier functions (CBF), obstacle avoidance, Pinocchio, ProxQP,
+C++20, ROS 2 Jazzy, MuJoCo.
